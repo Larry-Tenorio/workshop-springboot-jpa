@@ -14,6 +14,7 @@ import com.larryestudos.course.entities.User;
 import com.larryestudos.course.entities.enums.OrderStatus;
 import com.larryestudos.course.repositories.CategoryRepository;
 import com.larryestudos.course.repositories.OrderRepository;
+import com.larryestudos.course.repositories.ProductRepository;
 import com.larryestudos.course.repositories.UserRepository;
 
 @Configuration
@@ -28,6 +29,9 @@ public class TestConfig implements CommandLineRunner  {
 	
 	@Autowired
 	private CategoryRepository categoryRepository;
+	
+	@Autowired
+	private ProductRepository productRepository;
 	
 	@Override
 	public void run(String... args) throws Exception {
