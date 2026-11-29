@@ -10,6 +10,7 @@ import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
+import jakarta.persistence.Transient;
 
 @Entity
 @Table(name = "tb_product")
@@ -26,6 +27,7 @@ public class Product implements Serializable{
 	private Double preco;
 	private String imgUrl;
 	
+	@Transient
 	private Set<Category> categories = new HashSet<>();
 	
 	public Product() {
