@@ -13,7 +13,7 @@ import com.larryestudos.course.entities.Product;
 import com.larryestudos.course.services.ProductService;
 
 @RestController
-@RequestMapping(value = "/produtos")
+@RequestMapping(value = "/products")
 public class ProductResource {
 
 	@Autowired
