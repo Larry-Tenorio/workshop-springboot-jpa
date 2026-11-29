@@ -1,7 +1,9 @@
 package com.larryestudos.course.entities;
 
 import java.io.Serializable;
+import java.util.HashSet;
 import java.util.Objects;
+import java.util.Set;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -23,6 +25,8 @@ public class Product implements Serializable{
 	private String descricao;
 	private Double preco;
 	private String imgUrl;
+	
+	private Set<Category> categories = new HashSet<>();
 	
 	public Product() {
 		
@@ -75,6 +79,10 @@ public class Product implements Serializable{
 	public void setImgUrl(String imgUrl) {
 		this.imgUrl = imgUrl;
 	}
+	
+	public Set<Category> getCategories() {
+		return categories;
+	}
 
 	@Override
 	public int hashCode() {
@@ -92,7 +100,6 @@ public class Product implements Serializable{
 		Product other = (Product) obj;
 		return Objects.equals(id, other.id);
 	}
-	
-	
 
+	
 }
