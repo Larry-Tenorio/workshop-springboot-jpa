@@ -26,15 +26,6 @@ public class OrderItemPK implements Serializable{
 	@JoinColumn(name = "product_id")
 	private Product product;
 	
-	private Integer qiantity;
-	private Double price;
-	
-	
-	public OrderItemPK(Order order, Product product,Integer qiantity, Double price) {
-		super();
-		this.qiantity = qiantity;
-		this.price = price;
-	}
 
 
 	public Order getOrder() {
@@ -75,7 +66,5 @@ public class OrderItemPK implements Serializable{
 		return Objects.equals(order, other.order) && Objects.equals(product, other.product);
 	}
 
-
 	
-
 }
