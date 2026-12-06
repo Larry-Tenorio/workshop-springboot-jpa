@@ -13,7 +13,6 @@ import jakarta.persistence.Table;
 
 
 @Embeddable
-@Table(name = "")
 public class OrderItemPK implements Serializable{
 	
 	private static final long serialVersionUID = 1L;
